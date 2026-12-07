@@ -926,7 +926,7 @@
     byId("invoice-paper").innerHTML =
       '<div class="invoice-top"><div class="invoice-company"><img src="assets/logo.png" alt=""><div><h2>Sonu Tour &amp; Travel</h2>' +
       "<p>" + companyAddress + "</p><p><strong>GSTIN:</strong> [Enter company GSTIN]</p>" +
-      "<p><strong>Phone:</strong> +91 8963076586 &nbsp; <strong>Email:</strong> sonutourtraval@gmail.com</p></div></div>" +
+      "<p><strong>Phone:</strong> +91 8905976586 &nbsp; <strong>Email:</strong> sonutourtraval@gmail.com</p></div></div>" +
       '<div class="invoice-title"><h1>' + (isExpense ? "PURCHASE / EXPENSE" : "TAX INVOICE") + "</h1><strong>" + escapeHtml(invoice["Invoice No"] || "") +
       "</strong><small>Date: " + escapeHtml(displayDate(invoice.Date)) + "</small><small>Place of supply: " + escapeHtml(customerState) + "</small></div></div>" +
       '<div class="invoice-parties"><div><h3>' + (isExpense ? "Vendor details" : "Bill to") + "</h3><strong>" + escapeHtml(invoice["Client Name"] || "") +

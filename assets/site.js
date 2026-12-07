@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   document.querySelectorAll(".whatsapp-link[data-message]").forEach(function (link) {
-    link.href = "https://wa.me/918963076586?text=" + encodeURIComponent(link.dataset.message);
+    link.href = "https://wa.me/918905976586?text=" + encodeURIComponent(link.dataset.message);
   });
 
   var form = document.getElementById("enquiry-form");
@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", function () {
         "Service: " + data.get("service"),
         "Travel plans: " + (data.get("message") || "I'd like to discuss my plans.")
       ].join("\n");
-      window.open("https://wa.me/918963076586?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
+      window.open("https://wa.me/918905976586?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
     });
   }
 
